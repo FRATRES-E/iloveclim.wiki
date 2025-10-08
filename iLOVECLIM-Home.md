@@ -4,7 +4,7 @@ WARNING: his page is under construction, iLOVECLIM is undergoing a number of str
 
 ## Content
 
-- Installation Guide
+- [[Installation Guide|Install-Guide]]
 - Your first iLOVECLIM run
 - 
 
