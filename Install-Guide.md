@@ -66,3 +66,20 @@ Then, back to your iLOVECLIM folder, perform:
     ./i-operator/Niloveclim_install-FRATRES.sh
 
 ... that's it!!!
+
+# Machine specific setup
+
+## obelix @LSCE
+
+For the gfortran installation use:
+
+    module load netcdf/4.9.2-gcc14-acc
+    module load gcc/14.2.0-openacc
+
+For the intel FORTRAN installation use:
+
+    module load intel-fcomp/2020
+    module load hdf5/1.10.5
+    module load netcdf/4.7
+
+WARNING: FROG external permafrost library is currently incompatible with an intel FORTRAN installation process
