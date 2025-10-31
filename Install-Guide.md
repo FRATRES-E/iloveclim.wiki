@@ -19,3 +19,7 @@ Once appropriately edited, you can run LIPaS once to see if this was correct:
     ./lipas.sh
 
 (you can add the *-v* option to get verbose output). 
+
+The ask LIPaS to install the packages you need:
+
+    ./lipas -p semver,ncio,UUID-fortran,lapack
