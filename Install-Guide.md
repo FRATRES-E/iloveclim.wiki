@@ -54,7 +54,7 @@ First, we need to generate the makefile and make.macros/libinc files through lip
 
     ./lipas.sh -g absolute_path_towards_iloveclim_dir/i-operator/i-operator.toml
 
-Then get back to the iLOVECLIM directory, in the iLOVECLIM subfolder. 
+Then get back to the iLOVECLIM directory, in the i-operator subfolder. 
 Create an auto.lipas file using:
 
     ls ${HOME}/.lipas/config/*/*/conf.* > config/auto.lipas
