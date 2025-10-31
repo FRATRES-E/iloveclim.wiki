@@ -22,4 +22,41 @@ Once appropriately edited, you can run LIPaS once to see if this was correct:
 
 The ask LIPaS to install the packages you need:
 
-    ./lipas -p semver,ncio,UUID-fortran,lapack
+    ./lipas.sh -p semver,ncio,UUID-fortran,lapack
+
+## iLOVECLIM checkout
+
+Clone the git iloveclim directory to a fresh installation (replace "your_new_iloveclim" by your own directory name)
+
+    git clone --recursive https://github.com/FRATRES-E/iloveclim.git your_new_iloveclim 
+
+Just a comment : the iloveclim code is now public in FRATRES-E, but all our beloved installation and running tools are not. Hence you need to be part of the iloveclim-users team to get the submodule "i-operator" that does that part of the work.
+
+Get the standard input data (not part of iLOVECLIM anymore) at LSCE, something like, within the iLOVECLIM directory:
+
+    wget https://dods.lsce.ipsl.fr/iloveclim-dmr/ilcm-inps/inputs_iloveclim-2025-10-08.tar.bz2
+
+Unpack that previous package in the iLOVECLIM main directory with:
+
+    tar -xvjf inputs_iloveclim-2025-10-08.tar.bz2
+
+You are now ready for the install process.
+
+## iLOVECLIM Installation
+
+First, we need to generate the makefile and make.macros/libinc files through lipas. Go to your LIPaS directory and perform something like:
+
+    ./lipas.sh -g absolute_path_towards_iloveclim_dir/i-operator/i-operator.toml
+
+Then get back to the iLOVECLIM directory, in the iLOVECLIM subfolder. 
+Create an auto.lipas file using:
+
+    ls ${HOME}/.lipas/config/*/*/conf.* > config/auto.lipas
+
+(SANITY CHECK: auto.lipas should contain a path to one existing file)
+
+Then, back to your iLOVECLIM folder, perform:
+
+    ./i-operator/Niloveclim_install-FRATRES.sh
+
+... that's it!!!
