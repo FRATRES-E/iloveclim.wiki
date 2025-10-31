@@ -1,4 +1,4 @@
-## General Philosophy
+# General Philosophy
 
 ## Install methodology
 
@@ -6,6 +6,12 @@ The installation of iLOVECLIM depends on a few packages to function correctly. F
 Definition of the compilers and netCDF libraries is done through a machine-specific configuration file that can be found in LIPaS itself. With modern netCDF versions, it is easy to generate using the appropriate commands: 
     nc-config
     nf-config
+
+## Compiler choice
+
+The install process should rely on one version of a complete suite of netCDF library, C compiler and FORTRAN compiler. The LIPaS install may prompt you to use one or more of them. Whatever your choice, be *consistent*: if you start the installation with one, carry it throughout. 
+
+# Install process
 
 ## LIPaS setup
 
