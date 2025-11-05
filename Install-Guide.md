@@ -83,3 +83,15 @@ For the intel FORTRAN installation use:
     module load netcdf/4.7
 
 WARNING: FROG external permafrost library is currently incompatible with an intel FORTRAN installation process
+
+# Code update
+
+The setup is based on a submodule system. The i-operator submodule will only update if the version of the i-operator is updated in the commits of iLOVECLIM base code and if you use the following:
+
+    git pull --recurse-submodules
+
+which forces git to update the submodules as well. A more usual:
+
+    git pull
+
+will only update the iLOVECLIM base model and not the submodules.
