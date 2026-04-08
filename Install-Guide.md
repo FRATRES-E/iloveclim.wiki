@@ -28,7 +28,7 @@ Once appropriately edited, you can run LIPaS once to see if this was correct:
 
 The ask LIPaS to install the packages you need:
 
-    ./lipas.sh -p semver,ncio,UUID-fortran,lapack
+    ./lipas.sh -p semver,ncio,UUID-fortran,lapack,face
 
 ## iLOVECLIM checkout
 
