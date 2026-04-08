@@ -7,6 +7,7 @@ WARNING: his page is under construction, iLOVECLIM is undergoing a number of str
 - [[Installation Guide|Install-Guide]]
 - Your first iLOVECLIM run
 - For i-operator developpers: update of the detached head can be done with:
+
 `git submodule update --remote --merge`
 
 
