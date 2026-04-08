@@ -88,7 +88,7 @@ WARNING: FROG external permafrost library is currently incompatible with an inte
 
 The setup is based on a submodule system. The i-operator submodule will only update if the version of the i-operator is updated in the commits of iLOVECLIM base code and if you use the following:
 
-    git pull --recurse-submodules
+    git pull && git pull --recurse-submodules && git submodule update 
 
 which forces git to update the submodules as well. A more usual:
 
