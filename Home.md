@@ -19,6 +19,7 @@ WARNING: his page is under construction, iLOVECLIM is undergoing a number of str
     `git commit ...`
 
 [For the merging between branches when no automatic merge pull is possible]
+
 `git clone -b devel https://github.com/FRATRES-E/iloveclim.git iloveclim-devel`
 `git merge origin/main`
 `git diff ...`
