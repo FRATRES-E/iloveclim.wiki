@@ -20,9 +20,13 @@ WARNING: his page is under construction, iLOVECLIM is undergoing a number of str
 
 [For the merging between branches when no automatic merge pull is possible]
 `git clone -b devel https://github.com/FRATRES-E/iloveclim.git iloveclim-devel
+
  git merge origin/main
+
  git diff ... 
+
  git commit -m "Merged back the main into the devel branch"
+
  git push
 `
 
