@@ -11,12 +11,11 @@ WARNING: his page is under construction, iLOVECLIM is undergoing a number of str
 (You know who you are)
 
     After update of i-operator itself (in iLOVECLIM)
-
-    `git submodule update --remote --merge`
-
-    `git add ...`
-
-    `git commit ...`
+```shell
+git submodule update --remote --merge
+git add ...
+git commit ...
+```
 
 [For the merging between branches when no automatic merge pull is possible]
 ```shell
